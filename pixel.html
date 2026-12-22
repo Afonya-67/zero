@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZERO // Pixel Test</title><link rel="stylesheet" href="style.css"></head><body><main class="shell">
+<header class="top"><a href="book.html">← DOCUMENT 002</a><span class="status">IMAGE 003</span></header>
+<section class="panel"><p class="eyebrow">PIXEL TEST</p><h1>COUNT WHAT REMAINS</h1>
+<img class="puzzle-image" src="assets/pixel-test-02.png" alt="A ten by ten grid of dark and light squares">
+<p>Count every dark square. Ignore the grid lines. Enter the number.</p>
+<label for="pixelanswer">NUMERIC KEY</label><input id="pixelanswer" inputmode="numeric" placeholder="••">
+<button class="button" id="checkpixel">VERIFY KEY</button><p id="pixelresult" class="result" aria-live="polite"></p>
+</section><footer>ZERO // ARCHIVE NODE 03</footer></main>
+<script>
+document.getElementById('checkpixel').addEventListener('click',()=>{{
+ const r=document.getElementById('pixelresult');
+ if(document.getElementById('pixelanswer').value.trim()==='37'){{r.textContent='KEY ACCEPTED — THE NUMBER IS 37. NEXT FILE: 004.';}}
+ else r.textContent='ACCESS DENIED — COUNT THE DARK CELLS ONLY.';
+}});
+</script></body></html>

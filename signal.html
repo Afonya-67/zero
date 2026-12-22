@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZERO // Signal 001</title><link rel="stylesheet" href="style.css"></head><body><main class="shell">
+<header class="top"><a href="index.html">← ZERO</a><span class="status">SIGNAL 001</span></header>
+<section class="panel"><p class="eyebrow">INCOMING TRANSMISSION</p><h1>THE FIRST TRACE</h1>
+<p class="muted">The address is encoded. Decode it as Base64, then open the resulting relative URL.</p>
+<div class="cipher">YXNzZXRzL2NsdWUtMDEucG5n</div>
+<button class="button" id="decode">DECODE ADDRESS</button>
+<p id="result" class="result" aria-live="polite"></p>
+<p class="hint">A note on the image will tell you which story to find.</p>
+</section><footer>ZERO // ARCHIVE NODE 01</footer></main>
+<script>
+document.getElementById('decode').addEventListener('click',()=>{
+ const value=atob('YXNzZXRzL2NsdWUtMDEucG5n');
+ const result=document.getElementById('result');
+ result.innerHTML='';
+ const a=document.createElement('a'); a.href=value; a.textContent='OPEN DECODED IMAGE ↗'; a.className='textlink';
+ result.appendChild(a);
+});
+</script></body></html>

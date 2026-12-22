@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZERO // The Book</title><link rel="stylesheet" href="style.css"></head><body><main class="shell">
+<header class="top"><a href="signal.html">← SIGNAL 001</a><span class="status">DOCUMENT 002</span></header>
+<section class="panel"><p class="eyebrow">LITERARY EXTRACTION</p><h1>THE GIRL & THE RABBIT</h1>
+<p>Find the English story identified by the image. Use the first chapter and extract the three objects in this order:</p>
+<ol class="clues"><li>The colour of the key.</li><li>The object itself.</li><li>The place beyond the little door.</li></ol>
+<p class="muted">Use the original English text. Join the three words with hyphens.</p>
+<a class="textlink" href="https://www.gutenberg.org/ebooks/11" target="_blank" rel="noopener">OPEN THE BOOK — PROJECT GUTENBERG ↗</a>
+<div class="rule"></div><label for="bookanswer">ENTER THE THREE-WORD PATH</label>
+<input id="bookanswer" autocomplete="off" placeholder="word-word-word">
+<button class="button" id="checkbook">VERIFY</button><p id="bookresult" class="result" aria-live="polite"></p>
+</section><footer>ZERO // ARCHIVE NODE 02</footer></main>
+<script>
+document.getElementById('checkbook').addEventListener('click',()=>{{
+ const v=document.getElementById('bookanswer').value.trim().toLowerCase().replace(/\\s+/g,'-');
+ const r=document.getElementById('bookresult');
+ if(v==='golden-key-garden'){{r.textContent='ACCESS GRANTED — NEXT NODE: pixel.html';r.innerHTML+=' ';const a=document.createElement('a');a.href='pixel.html';a.textContent='CONTINUE ↗';a.className='textlink';r.appendChild(a);}}
+ else r.textContent='ACCESS DENIED — RECHECK THE ORDER.';
+}});
+</script></body></html>
